@@ -4,6 +4,9 @@
 
 Are you new to the world of digital design, FPGA programming, or system-on-chip (SoC) development? Or perhaps you're a seasoned engineer looking to deepen your understanding of the AXI4 protocol? Whether you're a student, a professional, or simply an enthusiast, this AXI4 Protocol Series is here to guide you through this essential topic. In this article, we'll explore how this series of articles can be an invaluable resource for your AXI4 journey.
 
+> <i>Click to expand/collapse</i>
+
+
 <details><summary><b><u>The AXI4 Protocol Dilemma</u></b></summary>
 <p>
 One of the most significant challenges when diving into the world of digital design is the lack of a central resource that comprehensively explains the AXI4 protocol. While there are various documents, tutorials, and snippets of information available online, they are often scattered and lack the cohesiveness needed for a clear understanding. This is where this AXI4 Protocol Series comes into play.
