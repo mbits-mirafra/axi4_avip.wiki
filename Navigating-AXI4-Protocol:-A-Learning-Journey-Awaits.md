@@ -140,8 +140,7 @@ Our AXI4 Protocol Series is designed to provide a comprehensive, accessible, and
 </details>
  
 
- 
-
-
+> <i>If you want to ask questions or have doubts, please 
+ [follow these steps](https://github.com/mbits-mirafra/axi4_avip/wiki/How-to-ask-Questions). </i>
 
  
