@@ -6,4 +6,6 @@ Our articles explore the core concepts and principles of AXI4, ensuring you gras
 
 ![Demystifying_AXI_Interconnection_Zynq_SoC_FPGA_blog_img_01](https://github.com/mbits-mirafra/axi4_avip/assets/15922511/6aa34fc6-44e6-4c73-8efc-03c2806a0941)
 
-## If you have any questions then go ahead an create your discussion-post. Detailed steps are in the below page:
+
+> <i>If you want to ask questions or have doubts, please 
+ [follow these steps](https://github.com/mbits-mirafra/axi4_avip/wiki/How-to-ask-Questions). </i>
