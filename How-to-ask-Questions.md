@@ -4,11 +4,17 @@ https://github.com/orgs/mbits-mirafra/discussions
 
 **Step1:** Click the _**QnA**_ category under AXI4 section
 
-<img width="207" alt="image" src="https://github.com/mbits-mirafra/axi4_avip/assets/15922511/263539e2-4e62-4428-a9e6-c6a0fecdc0a3">
+<img width="207" alt="image" src="https://github.com/mbits-mirafra/axi4_avip/assets/15922511/fd0c4b8f-d469-428b-ab13-3d2a9e5c48dd">
 
 <br> 
 
 
 <b>Step2:</b> Select the <b>New discussion</b>
 
-<img width="899" alt="image" src="https://github.com/mbits-mirafra/axi4_avip/assets/15922511/38bf7d20-b7fe-43f4-a8ac-8c816b953e6c">
+<img width="899" alt="image" src="https://github.com/mbits-mirafra/axi4_avip/assets/15922511/c6da3099-9819-498d-9405-c01cfec8b683">
+
+
+<b>Step3:</b> Enter the details  <br>
+<br>
+<br>
+<img width="889" alt="image" src="https://github.com/mbits-mirafra/axi4_avip/assets/15922511/bfc1b7a0-384b-46ce-ad1f-c3fd152cd33d">
