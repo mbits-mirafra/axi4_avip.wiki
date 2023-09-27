@@ -2,6 +2,10 @@
 
 In the vast realm of rules, guidelines, and conventions governing our everyday activities, the term "protocol" might sound technical and distant from our daily lives. However, if we shift our focus to a scenario that most of us are intimately familiar with—driving on the road—a remarkable revelation emerges. Protocols, it turns out, are not just a jumble of arbitrary rules; they're meticulously designed with a purpose in mind. In this exploration, we'll unravel the profound connection between protocols, purpose, and the rules of the road.
 
+
+<img width="600" alt="image" src="https://github.com/mbits-mirafra/axi4_avip/assets/15922511/3fd52f65-97ff-451e-9a4c-8f1a33e05d42">
+
+
 > <i>Click to expand/collapse</i>
 
 <details><summary><b><u>The Role of Indicators: Signaling Intent on the Road</u></b></summary>
