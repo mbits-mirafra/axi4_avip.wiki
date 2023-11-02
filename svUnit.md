@@ -29,4 +29,33 @@ We may infer a much higher quality design or testbench overall by first confirmi
 |20.|[Source and unit_test separate folders](https://github.com/mbits-mirafra/axi4_avip/issues/51)|
 |21.|[How to choose specific unit_test to run from a group of unit_tests](https://github.com/mbits-mirafra/axi4_avip/issues/52)|
 |22.|[Take a look at the edaplayground](https://github.com/mbits-mirafra/axi4_avip/issues/25)|
-|23.|[]()|
+|23.|[Run the basic example from the project - SVUnit](https://github.com/mbits-mirafra/axi4_avip/issues/21)|
+|24.|[best practices for naming the unit tests](https://github.com/mbits-mirafra/axi4_avip/issues/56)|
+|25.|[apb_slave](https://github.com/mbits-mirafra/axi4_avip/issues/63)|
+|26.|[Elaborating more about svunit_defines.svh](https://github.com/mbits-mirafra/axi4_avip/issues/79)|
+|27.|[UVM_report_mock](https://github.com/mbits-mirafra/axi4_avip/issues/67)|
+|28.|[UVM_express](https://github.com/mbits-mirafra/axi4_avip/issues/66)|
+|29.|[UVM example](https://github.com/mbits-mirafra/axi4_avip/issues/36)|
+|30.|[experimental example](https://github.com/mbits-mirafra/axi4_avip/issues/34)|
+|31.|[modules example](https://github.com/mbits-mirafra/axi4_avip/issues/35)|
+|32.|[Check the remaining examples from SVUnit section](https://github.com/mbits-mirafra/axi4_avip/issues/32)|
+|33.|[Record any errors while getting the setup](https://github.com/mbits-mirafra/axi4_avip/issues/68)|
+|34.|[multiple_test_classes](https://github.com/mbits-mirafra/axi4_avip/issues/59)|
+|35.|[test_fixture](https://github.com/mbits-mirafra/axi4_avip/issues/61)|
+|36.|[single_test_suite](https://github.com/mbits-mirafra/axi4_avip/issues/60)|
+|37.|[clk_and_reset](https://github.com/mbits-mirafra/axi4_avip/issues/62)|
+|38.|[classes/mock example](https://github.com/mbits-mirafra/axi4_avip/issues/33)|
+|39.|[wavedrom](https://github.com/mbits-mirafra/axi4_avip/issues/64)|
+|40.|[]()|
+|41.|[]()|
+|42.|[]()|
+|43.|[]()|
+|44.|[]()|
+|45.|[]()|
+|46.|[]()|
+|47.|[]()|
+|48.|[]()|
+|49.|[]()|
+|50.|[]()|
+|51.|[]()|
+|52.|[]()|
