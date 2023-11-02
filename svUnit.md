@@ -47,7 +47,7 @@ We may infer a much higher quality design or testbench overall by first confirmi
 |38.|[classes/mock example](https://github.com/mbits-mirafra/axi4_avip/issues/33)|
 |39.|[wavedrom](https://github.com/mbits-mirafra/axi4_avip/issues/64)|
 |40.|[Follow the examples folder and run a simple test](https://github.com/mbits-mirafra/axi4_avip/issues/57)|
-|41.|[]()|
+|41.|[Simple_model](https://github.com/mbits-mirafra/axi4_avip/issues/65)|
 |42.|[]()|
 |43.|[]()|
 |44.|[]()|
