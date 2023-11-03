@@ -6,8 +6,7 @@ We may infer a much higher quality design or testbench overall by first confirmi
 
 |**Sr. No**|**Topic**|
 |:-----------|:-----------------|
-|1.|[Install the git SVUnit project on the server / terminal](https://github.com/mbits-mirafra/axi4_avip/issues/20)|
-  * [Read the documentation to understand more about the usage](https://github.com/mbits-mirafra/axi4_avip/issues/24)
+|1.|[Installation and Setup steps](https://github.com/mbits-mirafra/axi4_avip/issues/20)|
 |2.|[Read the documentation to understand more about the usage](https://github.com/mbits-mirafra/axi4_avip/issues/24)|
 |3.|[Run the basic example from the project - SVUnit](https://github.com/mbits-mirafra/axi4_avip/issues/21)|
 |4.|[Write a basic example and run the SVUnit, use Questa simulator](https://github.com/mbits-mirafra/axi4_avip/issues/22)|
