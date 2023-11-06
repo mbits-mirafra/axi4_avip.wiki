@@ -55,4 +55,7 @@ We may infer a much higher quality design or testbench overall by first confirmi
 |41.|[Simple_model](https://github.com/mbits-mirafra/axi4_avip/issues/65)|
 |42.|[UVM_report_mock - More use cases](https://github.com/mbits-mirafra/axi4_avip/issues/89)|
 |43.|[How to get started with unit testing - Your FIRST unit_test](https://github.com/mbits-mirafra/axi4_avip/issues/25)|
-|44.|[]()|
+|44.|[How to run more than one testcase (each testcase has multiple tests)](https://github.com/mbits-mirafra/axi4_avip/issues/87)|
+|45.|[How to automatically choose unit test to run based on the UUT changed](https://github.com/mbits-mirafra/axi4_avip/issues/86)|
+|46.|[How to write and run unit tests using edaplayground](https://github.com/mbits-mirafra/axi4_avip/issues/88)|
+|47.|[]()|
