@@ -21,5 +21,6 @@ We may infer a much higher quality design or testbench overall by first confirmi
 |24.|[best practices for naming the unit tests](https://github.com/mbits-mirafra/axi4_avip/issues/56)|
 |27.|[UVM_report_mock](https://github.com/mbits-mirafra/axi4_avip/issues/67)|
 |33.|[Record any errors while getting the setup](https://github.com/mbits-mirafra/axi4_avip/issues/68)|
+|34.|[Document the steps related to "example" folder](https://github.com/mbits-mirafra/axi4_avip/issues/58)|
 |32.|[Check the remaining examples from SVUnit section](https://github.com/mbits-mirafra/axi4_avip/issues/32)|
 |23.|[Run the basic example from the project - SVUnit](https://github.com/mbits-mirafra/axi4_avip/issues/21)|
