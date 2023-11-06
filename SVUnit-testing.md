@@ -18,15 +18,6 @@ We may infer a much higher quality design or testbench overall by first confirmi
 
 |**Sr. No**|**Topic**|
 |:-----------|:-----------------|
-|6.|[Experiments and information of -out](https://github.com/mbits-mirafra/axi4_avip/issues/69)|
-|8.|[more details svUnit reporting macros](https://github.com/mbits-mirafra/axi4_avip/issues/70)|
-|10.|[Test setup and teardown.](https://github.com/mbits-mirafra/axi4_avip/issues/72)|
-|11.|[interacting with the UUT](https://github.com/mbits-mirafra/axi4_avip/issues/71)|
-|15.|[How to run a single test within a test_unit](https://github.com/mbits-mirafra/axi4_avip/issues/55)|
-|16.|[How to pass more then one MACRO using -define option](https://github.com/mbits-mirafra/axi4_avip/issues/80)|
-|17.|[check different verbosity level using command line](https://github.com/mbits-mirafra/axi4_avip/issues/77)|
-|18.|[How to run regression](https://github.com/mbits-mirafra/axi4_avip/issues/54)|
-|22.|[Take a look at the edaplayground](https://github.com/mbits-mirafra/axi4_avip/issues/25)|
 |23.|[Run the basic example from the project - SVUnit](https://github.com/mbits-mirafra/axi4_avip/issues/21)|
 |24.|[best practices for naming the unit tests](https://github.com/mbits-mirafra/axi4_avip/issues/56)|
 |25.|[apb_slave](https://github.com/mbits-mirafra/axi4_avip/issues/63)|
@@ -48,8 +39,4 @@ We may infer a much higher quality design or testbench overall by first confirmi
 |41.|[Simple_model](https://github.com/mbits-mirafra/axi4_avip/issues/65)|
 |42.|[UVM_report_mock - More use cases](https://github.com/mbits-mirafra/axi4_avip/issues/89)|
 |43.|[How to get started with unit testing - Your FIRST unit_test](https://github.com/mbits-mirafra/axi4_avip/issues/25)|
-|44.|[How to run more than one testcase (each testcase has multiple tests)](https://github.com/mbits-mirafra/axi4_avip/issues/87)|
-|45.|[How to automatically choose unit test to run based on the UUT changed](https://github.com/mbits-mirafra/axi4_avip/issues/86)|
-|46.|[How to write and run unit tests using edaplayground](https://github.com/mbits-mirafra/axi4_avip/issues/88)|
-|47.|[Learn about two perl files create_testrunner.pl and create_testsuite.pl](https://github.com/mbits-mirafra/axi4_avip/issues/84)|
 |48.|[]()|
