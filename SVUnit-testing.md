@@ -21,17 +21,11 @@ We may infer a much higher quality design or testbench overall by first confirmi
 |1.|[Install the git SVUnit project on the server / terminal](https://github.com/mbits-mirafra/axi4_avip/issues/20)|
 |2.|[Write a basic example and run the SVUnit, use Questa simulator](https://github.com/mbits-mirafra/axi4_avip/issues/22)|
 |3.|[Read the documentation to understand more about the usage](https://github.com/mbits-mirafra/axi4_avip/issues/24)|
-|4.|[Structure](https://github.com/mbits-mirafra/axi4_avip/issues/37)|
-|5.|[Create unit test Template](https://github.com/mbits-mirafra/axi4_avip/issues/38)|
 |6.|[Experiments and information of -out](https://github.com/mbits-mirafra/axi4_avip/issues/69)|
-|7.|[Writing unit test](https://github.com/mbits-mirafra/axi4_avip/issues/44)|
 |8.|[more details svUnit reporting macros](https://github.com/mbits-mirafra/axi4_avip/issues/70)|
 |9.|[check multiple FAIL_ macros in single `SVTEST](https://github.com/mbits-mirafra/axi4_avip/issues/53)|
 |10.|[Test setup and teardown.](https://github.com/mbits-mirafra/axi4_avip/issues/72)|
 |11.|[interacting with the UUT](https://github.com/mbits-mirafra/axi4_avip/issues/71)|
-|12.|[Special considerations for Unit Testing UVM components](https://github.com/mbits-mirafra/axi4_avip/issues/45)|
-|13.|[Running Unit Test](https://github.com/mbits-mirafra/axi4_avip/issues/46)|
-|14.|[Simulator Output](https://github.com/mbits-mirafra/axi4_avip/issues/47)|
 |15.|[How to run a single test within a test_unit](https://github.com/mbits-mirafra/axi4_avip/issues/55)|
 |16.|[How to pass more then one MACRO using -define option](https://github.com/mbits-mirafra/axi4_avip/issues/80)|
 |17.|[check different verbosity level using command line](https://github.com/mbits-mirafra/axi4_avip/issues/77)|
