@@ -51,4 +51,5 @@ We may infer a much higher quality design or testbench overall by first confirmi
 |44.|[How to run more than one testcase (each testcase has multiple tests)](https://github.com/mbits-mirafra/axi4_avip/issues/87)|
 |45.|[How to automatically choose unit test to run based on the UUT changed](https://github.com/mbits-mirafra/axi4_avip/issues/86)|
 |46.|[How to write and run unit tests using edaplayground](https://github.com/mbits-mirafra/axi4_avip/issues/88)|
-|47.|[]()|
+|47.|[Learn about two perl files create_testrunner.pl and create_testsuite.pl](https://github.com/mbits-mirafra/axi4_avip/issues/84)|
+|48.|[]()|
